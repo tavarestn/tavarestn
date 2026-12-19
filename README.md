@@ -1,36 +1,62 @@
-### Hi, I'm Antonio Tavares 👋
+<h1 align="left">Antonio Tavares</h1>
 
-**Financial crime × data × AI automation.** I'm a KYC Senior Analyst at a global fintech, in São Paulo, Brazil.
-Before that I spent 4.5 years at a large Brazilian digital bank, where I worked in fraud support and in the
-ombudsman team answering Central Bank complaints, and led an automation front that shipped 30+ internal tools.
+<p align="left">
+<b>Financial crime × data × AI automation</b><br/>
+KYC Senior Analyst at <b>Wise</b> · São Paulo, Brazil
+</p>
 
-I build the tools I wish compliance teams had: explainable, testable and honest about their limits.
+<p align="left">
+<a href="https://www.linkedin.com/in/antonio-tavares-7951061b2"><img src="https://img.shields.io/badge/LinkedIn-Antonio%20Tavares-0A66C2?logo=linkedin&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/languages-Portuguese%20·%20English-163300"/>
+<img src="https://img.shields.io/badge/focus-KYC%20·%20AML%20·%20Fraud%20·%20Compliance-9FE870"/>
+</p>
 
----
+I review high-risk customers for a living (EDD/CDD across European and Asian jurisdictions) and I build
+the tools I wish compliance teams had: **explainable, tested and honest about their limits**.
 
-#### 🔎 Featured projects
-
-| Project | What it shows | Stack |
-|---|---|---|
-| [**kyc-case-dossier**](https://github.com/tavarestn/kyc-case-dossier) | Pre-analysis dossiers for KYC reviews: 30/60/90-day volumes, top counterparties, UBO structure and explainable red flags | SQL · DuckDB · Python · Streamlit |
-| [**aml-transaction-monitoring**](https://github.com/tavarestn/aml-transaction-monitoring) | AML rules measured with precision and recall against seeded typologies, plus an unsupervised model as a second line | SQL · DuckDB · scikit-learn |
-| [**sanctions-screening-agent**](https://github.com/tavarestn/sanctions-screening-agent) | Explainable fuzzy name screening, threshold tuning, and an MCP server so AI assistants can screen names | Python · RapidFuzz · MCP · LLM |
-| [**bcb-complaints-analytics**](https://github.com/tavarestn/bcb-complaints-analytics) | 18 quarters of Central Bank of Brazil complaint data: who generates the most upheld complaints per client | Open data · DuckDB · pandas |
-| [**controls-testing-toolkit**](https://github.com/tavarestn/controls-testing-toolkit) | Statistical attribute sampling and reviewer-ready Excel workpapers for compliance control testing | SciPy · pandas · openpyxl |
-
-Every project runs on **synthetic or public data only**, has automated tests and CI, and explains its results.
+Before Wise, I spent years on the operational side of Brazilian fintech, in customer support, fraud
+support and an ombudsman team answering Central Bank complaints, where I led an automation front
+that shipped 30+ internal tools, including a response-template engine used by 18 squads.
 
 ---
 
-#### 🧰 Toolbox
+### 🔎 Financial crime
 
-**Data:** SQL · Python · pandas · DuckDB · Snowflake · dbt · Databricks · PySpark
-**AI & automation:** LLMs · RAG · MCP · AI agents · Apps Script · APIs · Zapier
-**Domain:** KYC / CDD / EDD · AML transaction monitoring · sanctions screening · fraud · complaints handling · control testing
+| Project | What it shows |
+|---|---|
+| [**kyc-case-dossier**](https://github.com/tavarestn/kyc-case-dossier) | Pre-analysis dossiers for KYC reviews: 30/60/90-day volumes, top counterparties, UBO structure, explainable red flags. SQL · DuckDB · Streamlit |
+| [**aml-transaction-monitoring**](https://github.com/tavarestn/aml-transaction-monitoring) | AML rules measured with precision and recall against seeded typologies, plus an unsupervised second line. SQL · scikit-learn |
+| [**sanctions-screening-agent**](https://github.com/tavarestn/sanctions-screening-agent) | Fuzzy sanctions screening with threshold tuning and an **MCP server** so AI assistants can screen names. RapidFuzz · MCP |
+| [**pix-fraud-detection**](https://github.com/tavarestn/pix-fraud-detection) | Pix scam detection with point-in-time features, a cost-based threshold and reason codes for every alert. scikit-learn |
 
-#### 🎓 Learning
-Database & Data Engineering at Universidade Presbiteriana Mackenzie (2025–2027) · FEBRABAN 200 ·
-certifications from Anthropic, Databricks and the University of Maryland.
+### ⚖️ Regulation & compliance
 
-#### 📫 Contact
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Antonio%20Tavares-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/antonio-tavares-7951061b2) · I work in Portuguese and English
+| Project | What it shows |
+|---|---|
+| [**regulatory-rag-assistant**](https://github.com/tavarestn/regulatory-rag-assistant) | Ask about Central Bank AML, Pix and cybersecurity rules and get answers that **cite the article**. BM25 · LLM with citation guard |
+| [**regulatory-change-monitor**](https://github.com/tavarestn/regulatory-change-monitor) | Daily digest of new amendments and revocations from the Central Bank API, scheduled with GitHub Actions, posted to Slack |
+| [**controls-testing-toolkit**](https://github.com/tavarestn/controls-testing-toolkit) | Statistical attribute sampling and reviewer-ready Excel workpapers for control testing. SciPy · openpyxl |
+
+### 🛠️ Operations & customer outcomes
+
+| Project | What it shows |
+|---|---|
+| [**complaint-response-drafter**](https://github.com/tavarestn/complaint-response-drafter) | Drafts responses to regulator-mediated complaints: business-day deadlines, PII redaction, template library, QA gate |
+| [**support-ops-control-tower**](https://github.com/tavarestn/support-ops-control-tower) | SLA countdown, fair triage and holiday-overlap alerts for a complaints team, as a single-file dashboard |
+| [**bcb-complaints-analytics**](https://github.com/tavarestn/bcb-complaints-analytics) | 18 quarters of the Central Bank's complaint ranking: who gets the most upheld complaints per client, and the 2024 methodology break |
+
+Every project uses **synthetic or public data only**, runs its tests on every push, and states its
+results and limitations in the README.
+
+---
+
+### 🧰 Toolbox
+
+**Data** · SQL · Python · pandas · DuckDB · Snowflake · dbt · Databricks · PySpark
+**AI & automation** · LLMs · RAG · MCP · AI agents · Claude · Apps Script · APIs · Zapier
+**Domain** · KYC / CDD / EDD · AML monitoring · sanctions · fraud · complaints handling · control testing
+
+### 🎓 Learning
+
+Database & Data Engineering at Universidade Presbiteriana Mackenzie (2025–2027) · Google AI Student
+Ambassador 2026 · FEBRABAN 200 · certifications from Anthropic, Databricks and the University of Maryland.
