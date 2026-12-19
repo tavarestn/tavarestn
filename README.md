@@ -40,7 +40,7 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 
 | Project | What it shows |
 |---|---|
-| [**support-ops-control-tower**](https://github.com/tavarestn/support-ops-control-tower-) | SLA countdown, fair triage and holiday-overlap alerts for a complaints team, as a single-file dashboard |
+| [**support-ops-control-tower**](https://github.com/tavarestn/support-ops-control-tower) | SLA countdown, wrong-squad detection, early warnings before the D10 deadline, fair triage and holiday-overlap alerts for a complaints team |
 | [**bcb-complaints-analytics**](https://github.com/tavarestn/bcb-complaints-analytics) | 18 quarters of the Central Bank's complaint ranking: who gets the most upheld complaints per client, and the 2024 methodology break |
 
 ### 🌎 Public-interest data
