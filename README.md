@@ -43,6 +43,12 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 | [**support-ops-control-tower**](https://github.com/tavarestn/support-ops-control-tower-) | SLA countdown, fair triage and holiday-overlap alerts for a complaints team, as a single-file dashboard |
 | [**bcb-complaints-analytics**](https://github.com/tavarestn/bcb-complaints-analytics) | 18 quarters of the Central Bank's complaint ranking: who gets the most upheld complaints per client, and the 2024 methodology break |
 
+### 🌎 Public-interest data
+
+| Project | What it shows |
+|---|---|
+| [**braskem-maceio-analysis**](https://github.com/tavarestn/braskem-maceio-analysis) | *A conta de Maceió*: census 2010 vs 2022 shows the neighbourhoods hit by the salt-mining subsidence emptied out (Mutange: 2,632 → 0), set against R$40 thousand in federal fines and a R$40 billion police loss estimate. pandas · GeoPandas · IBGE |
+
 Every project uses **synthetic or public data only**, runs its tests on every push, and states its
 results and limitations in the README.
 
