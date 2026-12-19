@@ -33,4 +33,4 @@ Database & Data Engineering at Universidade Presbiteriana Mackenzie (2025–2027
 certifications from Anthropic, Databricks and the University of Maryland.
 
 #### 📫 Contact
-[LinkedIn](LINKEDIN_URL) · Portuguese and English
+Find me on LinkedIn as **Antonio Tavares** · I work in Portuguese and English
