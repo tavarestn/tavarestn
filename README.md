@@ -34,15 +34,13 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 | Project | What it shows |
 |---|---|
 | [**regulatory-rag-assistant**](https://github.com/tavarestn/regulatory-rag-assistant) | Ask about Central Bank AML, Pix and cybersecurity rules and get answers that **cite the article**. BM25 · LLM with citation guard |
-| [**regulatory-change-monitor**](https://github.com/tavarestn/regulatory-change-monitor) | Daily digest of new amendments and revocations from the Central Bank API, scheduled with GitHub Actions, posted to Slack |
 | [**controls-testing-toolkit**](https://github.com/tavarestn/controls-testing-toolkit) | Statistical attribute sampling and reviewer-ready Excel workpapers for control testing. SciPy · openpyxl |
 
 ### 🛠️ Operations & customer outcomes
 
 | Project | What it shows |
 |---|---|
-| [**complaint-response-drafter**](https://github.com/tavarestn/complaint-response-drafter) | Drafts responses to regulator-mediated complaints: business-day deadlines, PII redaction, template library, QA gate |
-| [**support-ops-control-tower**](https://github.com/tavarestn/support-ops-control-tower) | SLA countdown, fair triage and holiday-overlap alerts for a complaints team, as a single-file dashboard |
+| [**support-ops-control-tower**](https://github.com/tavarestn/support-ops-control-tower-) | SLA countdown, fair triage and holiday-overlap alerts for a complaints team, as a single-file dashboard |
 | [**bcb-complaints-analytics**](https://github.com/tavarestn/bcb-complaints-analytics) | 18 quarters of the Central Bank's complaint ranking: who gets the most upheld complaints per client, and the 2024 methodology break |
 
 Every project uses **synthetic or public data only**, runs its tests on every push, and states its
