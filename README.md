@@ -63,11 +63,11 @@ results and limitations in the README.
 
 ### 📦 Install and use
 
-Two tools install with one command and run on your machine:
+Two tools are published on PyPI and run on your machine:
 
 ```bash
-pip install "sanctions-screening-agent[mcp] @ git+https://github.com/tavarestn/sanctions-screening-agent"
-pip install "regulatory-rag-assistant @ git+https://github.com/tavarestn/regulatory-rag-assistant"
+pip install "sanctions-screening-agent[mcp]"
+pip install regulatory-rag-assistant
 ```
 
 `screening-mcp` plugs sanctions screening into any MCP client (Claude Desktop, Claude Code and others).
