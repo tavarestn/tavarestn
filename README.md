@@ -25,6 +25,7 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 | Project | What it shows |
 |---|---|
 | [**kyc-case-dossier**](https://github.com/tavarestn/kyc-case-dossier) | Pre-analysis dossiers for KYC reviews: 30/60/90-day volumes, top counterparties, UBO structure, explainable red flags. SQL · DuckDB · Streamlit |
+| [**coaf-case-workbench**](https://github.com/tavarestn/coaf-case-workbench) | From alert to COAF report with the Central Bank rules in code: explained indicators, 45-day and next-business-day deadlines, four-eyes approval, hash-chained audit trail, fact-only AI draft and an anti-tipping-off check |
 | [**aml-transaction-monitoring**](https://github.com/tavarestn/aml-transaction-monitoring) | AML rules measured with precision and recall against seeded typologies, plus an unsupervised second line. SQL · scikit-learn |
 | [**sanctions-screening-agent**](https://github.com/tavarestn/sanctions-screening-agent) | Fuzzy sanctions screening with threshold tuning and an **MCP server** so AI assistants can screen names. RapidFuzz · MCP |
 | [**pix-fraud-detection**](https://github.com/tavarestn/pix-fraud-detection) | Pix scam detection with point-in-time features, a cost-based threshold and reason codes for every alert. scikit-learn |
