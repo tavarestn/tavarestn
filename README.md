@@ -42,7 +42,7 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 |---|---|
 | [**support-ops-control-tower**](https://github.com/tavarestn/support-ops-control-tower) | SLA countdown, wrong-squad detection, early warnings before the D10 deadline, fair triage and holiday-overlap alerts for a complaints team |
 | [**bcb-complaints-analytics**](https://github.com/tavarestn/bcb-complaints-analytics) | 18 quarters of the Central Bank's complaint ranking: who gets the most upheld complaints per client, and the 2024 methodology break |
-| [**data-stack-trainer**](https://github.com/tavarestn/data-stack-trainer) | Learn SQL, Snowflake, dbt, Superset and Lightdash: a 55-question quiz, a synthetic KYC dataset, a dbt project with tests and Lightdash metrics, and SQL exercises with an auto-grader. dbt · DuckDB |
+| [**data-stack-trainer**](https://github.com/tavarestn/data-stack-trainer) | Learn SQL, Snowflake, dbt, Superset and Lightdash: a [55-question quiz](https://tavarestn.github.io/data-stack-trainer/), a synthetic KYC dataset, a dbt project with tests and Lightdash metrics, and SQL exercises with an auto-grader. dbt · DuckDB |
 
 ### 🌎 Public-interest data
 
