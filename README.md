@@ -30,6 +30,8 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 | [**sanctions-screening-agent**](https://github.com/tavarestn/sanctions-screening-agent) | Fuzzy sanctions screening with threshold tuning and an **MCP server** so AI assistants can screen names. RapidFuzz · MCP |
 | [**pix-fraud-detection**](https://github.com/tavarestn/pix-fraud-detection) | Pix scam detection with point-in-time features, a cost-based threshold and reason codes for every alert. scikit-learn |
 | [**pix-fraud-recovery-monitor**](https://github.com/tavarestn/pix-fraud-recovery-monitor) | Self-updating monitor of Central Bank Pix fraud data: R$6.5 bn in accepted claims in Jan–Oct 2026, only 13.2% returned through the MED refund mechanism, and why the money is gone. Refreshes monthly with GitHub Actions |
+| [**company-risk-graph**](https://github.com/tavarestn/company-risk-graph) | Ownership graph of companies sanctioned in Brazil (CGU CEIS/CNEP/leniency + Central Bank penalties) crossed with the full Receita Federal partners file: 69k linked companies, people who are partners in 3+ sanctioned firms. Names and CPFs hashed. DuckDB · NetworkX |
+| [**crypto-travel-rule-kit**](https://github.com/tavarestn/crypto-travel-rule-kit) | Crypto compliance kit: Travel Rule payload checks (IVMS101-style), wallet risk by hops and exposure to illicit sources, and explained stablecoin typology alerts. Synthetic data |
 
 ### ⚖️ Regulation & compliance
 
@@ -37,6 +39,7 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 |---|---|
 | [**regulatory-rag-assistant**](https://github.com/tavarestn/regulatory-rag-assistant) | Ask about Central Bank AML, Pix and cybersecurity rules and get answers that **cite the article**. BM25 · LLM with citation guard |
 | [**controls-testing-toolkit**](https://github.com/tavarestn/controls-testing-toolkit) | Statistical attribute sampling and reviewer-ready Excel workpapers for control testing. SciPy · openpyxl |
+| [**fincrime-kri-cockpit**](https://github.com/tavarestn/fincrime-kri-cockpit) | Key risk indicators and QA for a financial-crime operation: thresholds, escalation rules, QA sampling with critical criteria and reviewer agreement (kappa), published as a dashboard. [Live dashboard](https://tavarestn.github.io/fincrime-kri-cockpit) |
 
 ### 🛠️ Operations & customer outcomes
 
