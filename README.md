@@ -76,7 +76,8 @@ pip install regulatory-rag-assistant
 
 | Project | Contribution |
 |---|---|
-| [**Querido Diário**](https://github.com/okfn-brasil/querido-diario) (Open Knowledge Brasil) | Base spider for the Procede Bahia gazette platform, starting with Serra do Ramalho (BA), my hometown, so its official gazette becomes searchable. *In progress* |
+| [**Querido Diário**](https://github.com/okfn-brasil/querido-diario) (Open Knowledge Brasil) | Base spider for the Procede Bahia gazette platform, starting with Serra do Ramalho (BA), my hometown, so its official gazette becomes searchable ([PR #1618](https://github.com/okfn-brasil/querido-diario/pull/1618)). *In progress* |
+| [**awesome-mcp-servers**](https://github.com/punkpeye/awesome-mcp-servers) | Listing for my sanctions-screening MCP server in Finance & Fintech ([PR #23955](https://github.com/punkpeye/awesome-mcp-servers/pull/23955)). *Under review* |
 
 ---
 
