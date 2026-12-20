@@ -6,6 +6,7 @@ KYC Senior Analyst at <b>Wise</b> · São Paulo, Brazil
 </p>
 
 <p align="left">
+<a href="https://claude.ai/u/tavarestn"><img src="https://img.shields.io/badge/Claude-portfolio-D97757"/></a>
 <a href="https://www.linkedin.com/in/antonio-tavares-7951061b2"><img src="https://img.shields.io/badge/LinkedIn-Antonio%20Tavares-0A66C2?logo=linkedin&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/languages-Portuguese%20·%20English-163300"/>
 <img src="https://img.shields.io/badge/focus-KYC%20·%20AML%20·%20Fraud%20·%20Compliance-9FE870"/>
@@ -57,6 +58,25 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 
 Every project uses **synthetic or public data only**, runs its tests on every push, and states its
 results and limitations in the README.
+
+---
+
+### 📦 Install and use
+
+Two tools install with one command and run on your machine:
+
+```bash
+pip install "sanctions-screening-agent[mcp] @ git+https://github.com/tavarestn/sanctions-screening-agent"
+pip install "regulatory-rag-assistant @ git+https://github.com/tavarestn/regulatory-rag-assistant"
+```
+
+`screening-mcp` plugs sanctions screening into any MCP client (Claude Desktop, Claude Code and others).
+
+### 🤝 Open source contributions
+
+| Project | Contribution |
+|---|---|
+| [**Querido Diário**](https://github.com/okfn-brasil/querido-diario) (Open Knowledge Brasil) | Base spider for the Procede Bahia gazette platform, starting with Serra do Ramalho (BA), my hometown, so its official gazette becomes searchable. *In progress* |
 
 ---
 
