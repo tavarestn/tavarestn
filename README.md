@@ -28,6 +28,7 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 | [**aml-transaction-monitoring**](https://github.com/tavarestn/aml-transaction-monitoring) | AML rules measured with precision and recall against seeded typologies, plus an unsupervised second line. SQL · scikit-learn |
 | [**sanctions-screening-agent**](https://github.com/tavarestn/sanctions-screening-agent) | Fuzzy sanctions screening with threshold tuning and an **MCP server** so AI assistants can screen names. RapidFuzz · MCP |
 | [**pix-fraud-detection**](https://github.com/tavarestn/pix-fraud-detection) | Pix scam detection with point-in-time features, a cost-based threshold and reason codes for every alert. scikit-learn |
+| [**pix-fraud-recovery-monitor**](https://github.com/tavarestn/pix-fraud-recovery-monitor) | Self-updating monitor of Central Bank Pix fraud data: R$6.5 bn in accepted claims in Jan–Oct 2026, only 13.2% returned through the MED refund mechanism, and why the money is gone. Refreshes monthly with GitHub Actions |
 
 ### ⚖️ Regulation & compliance
 
