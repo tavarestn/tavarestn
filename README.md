@@ -21,6 +21,17 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 
 ---
 
+### 👀 Start here
+
+| If you hire for | Look at these first |
+|---|---|
+| KYC · AML · financial crime | [kyc-case-dossier](https://github.com/tavarestn/kyc-case-dossier) · [coaf-case-workbench](https://github.com/tavarestn/coaf-case-workbench) · [aml-transaction-monitoring](https://github.com/tavarestn/aml-transaction-monitoring) |
+| Data engineering · analytics | [bcb-complaints-analytics](https://github.com/tavarestn/bcb-complaints-analytics) · [company-risk-graph](https://github.com/tavarestn/company-risk-graph) · [data-stack-trainer](https://github.com/tavarestn/data-stack-trainer) |
+| AI engineering | [sanctions-screening-agent](https://github.com/tavarestn/sanctions-screening-agent) (MCP server, on PyPI) · [regulatory-rag-assistant](https://github.com/tavarestn/regulatory-rag-assistant) (RAG with citations, on PyPI) |
+| Ops · process · controls | [support-ops-control-tower](https://github.com/tavarestn/support-ops-control-tower) · [fincrime-kri-cockpit](https://github.com/tavarestn/fincrime-kri-cockpit) ([live](https://tavarestn.github.io/fincrime-kri-cockpit)) · [controls-testing-toolkit](https://github.com/tavarestn/controls-testing-toolkit) |
+
+---
+
 ### 🔎 Financial crime
 
 | Project | What it shows |
