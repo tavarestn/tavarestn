@@ -82,7 +82,7 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 
 | Project | What it shows |
 |---|---|
-| [**braskem-maceio-analysis**](https://github.com/tavarestn/braskem-maceio-analysis) | *A conta de Maceió*: census 2010 vs 2022 shows the neighbourhoods hit by the salt-mining subsidence emptied out (Mutange: 2,632 → 0), set against R$40 thousand in federal fines and a R$40 billion police loss estimate. [Interactive page](https://tavarestn.github.io/braskem-maceio-analysis/). pandas · GeoPandas · IBGE |
+| [**braskem-maceio-analysis**](https://github.com/tavarestn/braskem-maceio-analysis) | *A conta de Maceió*: census 2010 vs 2022 shows the neighbourhoods hit by the salt-mining subsidence emptied out (Mutange: 2,632 → 0), set against R$40 thousand in federal fines and a R$40 billion police loss estimate. [Interactive page](https://tavarestn.github.io/braskem-maceio-analysis/) · DOI [10.5281/zenodo.25546990](https://doi.org/10.5281/zenodo.25546990). pandas · GeoPandas · IBGE |
 
 Every project uses **synthetic or public data only**, runs its tests on every push, and states its
 results and limitations in the README.
