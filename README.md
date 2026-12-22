@@ -21,6 +21,17 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 
 ---
 
+### ▶️ Try without installing
+
+| Demo | What you can do |
+|---|---|
+| [**Sanctions screening**](https://tavarestn.github.io/sanctions-screening-agent/) | Screen a name in the browser and see why it matched. Benchmarked on the real OFAC SDN list: **98% precision, 90% recall** |
+| [**KYC case dossier**](https://tavarestn.github.io/kyc-case-dossier/) | Pick a company, read the one-page dossier and the SQL that built it |
+| [**A conta de Maceió**](https://tavarestn.github.io/braskem-maceio-analysis/) | Interactive map of the 33 census tracts that emptied out |
+| [**Fincrime KRI cockpit**](https://tavarestn.github.io/fincrime-kri-cockpit) | Risk indicators, thresholds and QA for a financial-crime operation |
+
+---
+
 ### 👀 Start here
 
 | If you hire for | Look at these first |
@@ -36,13 +47,13 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 
 | Project | What it shows |
 |---|---|
-| [**kyc-case-dossier**](https://github.com/tavarestn/kyc-case-dossier) | Pre-analysis dossiers for KYC reviews: 30/60/90-day volumes, top counterparties, UBO structure, explainable red flags. SQL · DuckDB · Streamlit |
+| [**kyc-case-dossier**](https://github.com/tavarestn/kyc-case-dossier) | Pre-analysis dossiers for KYC reviews: 30/60/90-day volumes, top counterparties, UBO structure, explainable red flags. [Live demo](https://tavarestn.github.io/kyc-case-dossier/). SQL · DuckDB |
 | [**coaf-case-workbench**](https://github.com/tavarestn/coaf-case-workbench) | From alert to COAF report with the Central Bank rules in code: explained indicators, 45-day and next-business-day deadlines, four-eyes approval, hash-chained audit trail, fact-only AI draft and an anti-tipping-off check |
 | [**aml-transaction-monitoring**](https://github.com/tavarestn/aml-transaction-monitoring) | AML rules measured with precision and recall against seeded typologies, plus an unsupervised second line. SQL · scikit-learn |
-| [**sanctions-screening-agent**](https://github.com/tavarestn/sanctions-screening-agent) | Fuzzy sanctions screening with threshold tuning and an **MCP server** so AI assistants can screen names. RapidFuzz · MCP |
+| [**sanctions-screening-agent**](https://github.com/tavarestn/sanctions-screening-agent) | Explainable sanctions screening with an **MCP server** so AI assistants can screen names. On the real OFAC SDN list (17,736 entities): 98% precision and 90% recall at threshold 85. [Live demo](https://tavarestn.github.io/sanctions-screening-agent/). RapidFuzz · MCP |
 | [**pix-fraud-detection**](https://github.com/tavarestn/pix-fraud-detection) | Pix scam detection with point-in-time features, a cost-based threshold and reason codes for every alert. scikit-learn |
 | [**pix-fraud-recovery-monitor**](https://github.com/tavarestn/pix-fraud-recovery-monitor) | Self-updating monitor of Central Bank Pix fraud data: R$6.5 bn in accepted claims in Jan–Oct 2026, only 13.2% returned through the MED refund mechanism, and why the money is gone. Refreshes monthly with GitHub Actions |
-| [**company-risk-graph**](https://github.com/tavarestn/company-risk-graph) | Ownership graph of companies sanctioned in Brazil (CGU CEIS/CNEP/leniency + Central Bank penalties) crossed with the full Receita Federal partners file: 69k linked companies, people who are partners in 3+ sanctioned firms. Names and CPFs hashed. DuckDB · NetworkX |
+| [**company-risk-graph**](https://github.com/tavarestn/company-risk-graph) | Ownership graph of companies sanctioned in Brazil (CGU CEIS/CNEP/leniency + Central Bank penalties) crossed with the full Receita Federal partners file: 68.9k linked companies, people who are partners in 3+ sanctioned firms. Names and CPFs hashed. **Refreshes monthly** with GitHub Actions. DuckDB · NetworkX |
 | [**crypto-travel-rule-kit**](https://github.com/tavarestn/crypto-travel-rule-kit) | Crypto compliance kit: Travel Rule payload checks (IVMS101-style), wallet risk by hops and exposure to illicit sources, and explained stablecoin typology alerts. Synthetic data |
 
 ### ⚖️ Regulation & compliance
@@ -57,7 +68,7 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 
 | Project | What it shows |
 |---|---|
-| [**fincrime-data-platform**](https://github.com/tavarestn/fincrime-data-platform) | Daily batch pipeline for financial-crime data: Parquet lake (bronze), dbt silver and gold with SCD2 customer history and point-in-time joins, a quality gate that reconciles every day with the source, and an Airflow 3 DAG with ordered, idempotent backfills. Airflow · dbt · DuckDB |
+| [**fincrime-data-platform**](https://github.com/tavarestn/fincrime-data-platform) | Daily batch pipeline for financial-crime data: Parquet lake (bronze), dbt silver and gold with SCD2 customer history and point-in-time joins, a quality gate that reconciles every day with the source, and an Airflow 3 DAG with ordered, idempotent backfills. **Runs every business day** on GitHub Actions with a public run history. Airflow · dbt · DuckDB |
 
 ### 🛠️ Operations & customer outcomes
 
@@ -71,7 +82,7 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 
 | Project | What it shows |
 |---|---|
-| [**braskem-maceio-analysis**](https://github.com/tavarestn/braskem-maceio-analysis) | *A conta de Maceió*: census 2010 vs 2022 shows the neighbourhoods hit by the salt-mining subsidence emptied out (Mutange: 2,632 → 0), set against R$40 thousand in federal fines and a R$40 billion police loss estimate. pandas · GeoPandas · IBGE |
+| [**braskem-maceio-analysis**](https://github.com/tavarestn/braskem-maceio-analysis) | *A conta de Maceió*: census 2010 vs 2022 shows the neighbourhoods hit by the salt-mining subsidence emptied out (Mutange: 2,632 → 0), set against R$40 thousand in federal fines and a R$40 billion police loss estimate. [Interactive page](https://tavarestn.github.io/braskem-maceio-analysis/). pandas · GeoPandas · IBGE |
 
 Every project uses **synthetic or public data only**, runs its tests on every push, and states its
 results and limitations in the README.
