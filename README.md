@@ -26,7 +26,7 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 | If you hire for | Look at these first |
 |---|---|
 | KYC · AML · financial crime | [kyc-case-dossier](https://github.com/tavarestn/kyc-case-dossier) · [coaf-case-workbench](https://github.com/tavarestn/coaf-case-workbench) · [aml-transaction-monitoring](https://github.com/tavarestn/aml-transaction-monitoring) |
-| Data engineering · analytics | [bcb-complaints-analytics](https://github.com/tavarestn/bcb-complaints-analytics) · [company-risk-graph](https://github.com/tavarestn/company-risk-graph) · [data-stack-trainer](https://github.com/tavarestn/data-stack-trainer) |
+| Data engineering · analytics | [fincrime-data-platform](https://github.com/tavarestn/fincrime-data-platform) (Airflow · dbt · SCD2 · quality gate) · [bcb-complaints-analytics](https://github.com/tavarestn/bcb-complaints-analytics) · [company-risk-graph](https://github.com/tavarestn/company-risk-graph) · [data-stack-trainer](https://github.com/tavarestn/data-stack-trainer) |
 | AI engineering | [sanctions-screening-agent](https://github.com/tavarestn/sanctions-screening-agent) (MCP server, on PyPI) · [regulatory-rag-assistant](https://github.com/tavarestn/regulatory-rag-assistant) (RAG with citations, on PyPI) |
 | Ops · process · controls | [support-ops-control-tower](https://github.com/tavarestn/support-ops-control-tower) · [fincrime-kri-cockpit](https://github.com/tavarestn/fincrime-kri-cockpit) ([live](https://tavarestn.github.io/fincrime-kri-cockpit)) · [controls-testing-toolkit](https://github.com/tavarestn/controls-testing-toolkit) |
 
@@ -52,6 +52,12 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 | [**regulatory-rag-assistant**](https://github.com/tavarestn/regulatory-rag-assistant) | Ask about Central Bank AML, Pix and cybersecurity rules and get answers that **cite the article**. BM25 · LLM with citation guard |
 | [**controls-testing-toolkit**](https://github.com/tavarestn/controls-testing-toolkit) | Statistical attribute sampling and reviewer-ready Excel workpapers for control testing. SciPy · openpyxl |
 | [**fincrime-kri-cockpit**](https://github.com/tavarestn/fincrime-kri-cockpit) | Key risk indicators and QA for a financial-crime operation: thresholds, escalation rules, QA sampling with critical criteria and reviewer agreement (kappa), published as a dashboard. [Live dashboard](https://tavarestn.github.io/fincrime-kri-cockpit) |
+
+### 🧱 Data engineering
+
+| Project | What it shows |
+|---|---|
+| [**fincrime-data-platform**](https://github.com/tavarestn/fincrime-data-platform) | Daily batch pipeline for financial-crime data: Parquet lake (bronze), dbt silver and gold with SCD2 customer history and point-in-time joins, a quality gate that reconciles every day with the source, and an Airflow 3 DAG with ordered, idempotent backfills. Airflow · dbt · DuckDB |
 
 ### 🛠️ Operations & customer outcomes
 
