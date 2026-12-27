@@ -28,6 +28,7 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 | [**Sanctions screening**](https://tavarestn.github.io/sanctions-screening-agent/) | Screen a name in the browser and see why it matched. Benchmarked on the real OFAC SDN list: **98% precision, 90% recall** |
 | [**KYC case dossier**](https://tavarestn.github.io/kyc-case-dossier/) | Pick a company, read the one-page dossier and the SQL that built it |
 | [**A conta de Maceió**](https://tavarestn.github.io/braskem-maceio-analysis/) | Interactive map of the 33 census tracts that emptied out |
+| [**El Niño ou aquecimento?**](https://tavarestn.github.io/elnino-sao-paulo/) | São Paulo climate and Enel power cuts, updated every week |
 | [**Fincrime KRI cockpit**](https://tavarestn.github.io/fincrime-kri-cockpit) | Risk indicators, thresholds and QA for a financial-crime operation |
 
 ---
@@ -83,6 +84,7 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 | Project | What it shows |
 |---|---|
 | [**braskem-maceio-analysis**](https://github.com/tavarestn/braskem-maceio-analysis) | *A conta de Maceió*: census 2010 vs 2022 shows the neighbourhoods hit by the salt-mining subsidence emptied out (Mutange: 2,632 → 0), set against R$40 thousand in federal fines and a R$40 billion police loss estimate. [Interactive page](https://tavarestn.github.io/braskem-maceio-analysis/) · DOI [10.5281/zenodo.25546990](https://doi.org/10.5281/zenodo.25546990). pandas · GeoPandas · IBGE |
+| [**elnino-sao-paulo**](https://github.com/tavarestn/elnino-sao-paulo) | The 2026 El Niño is the strongest since 1950. 76 years of NOAA and ERA5 data for six São Paulo cities separate El Niño from the warming trend, and ANEEL outage records show three storms cause about 40% of a year's hours without power in Enel SP's area. Updated weekly by GitHub Actions, open to new cities. pandas · DuckDB · SciPy |
 
 Every project uses **synthetic or public data only**, runs its tests on every push, and states its
 results and limitations in the README.
