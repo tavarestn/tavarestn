@@ -36,7 +36,7 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 
 | If you hire for | Look at these first |
 |---|---|
-| KYC · AML · financial crime | [kyc-case-dossier](https://github.com/tavarestn/kyc-case-dossier) · [coaf-case-workbench](https://github.com/tavarestn/coaf-case-workbench) · [aml-transaction-monitoring](https://github.com/tavarestn/aml-transaction-monitoring) |
+| KYC · AML · financial crime | [kyc-case-dossier](https://github.com/tavarestn/kyc-case-dossier) · [coaf-case-workbench](https://github.com/tavarestn/coaf-case-workbench) · [aml-transaction-monitoring](https://github.com/tavarestn/aml-transaction-monitoring) · [kyc-sql-cookbook](https://github.com/tavarestn/kyc-sql-cookbook) (9 AML patterns in SQL) |
 | Data engineering · analytics | [fincrime-data-platform](https://github.com/tavarestn/fincrime-data-platform) (Airflow · dbt · SCD2 · quality gate) · [bcb-complaints-analytics](https://github.com/tavarestn/bcb-complaints-analytics) · [company-risk-graph](https://github.com/tavarestn/company-risk-graph) · [data-stack-trainer](https://github.com/tavarestn/data-stack-trainer) |
 | AI engineering | [sanctions-screening-agent](https://github.com/tavarestn/sanctions-screening-agent) (MCP server, on PyPI) · [regulatory-rag-assistant](https://github.com/tavarestn/regulatory-rag-assistant) (RAG with citations, on PyPI) · [job-search-agents](https://github.com/tavarestn/job-search-agents) (multi-agent job search that can't invent resume facts) |
 | Ops · process · controls | [support-ops-control-tower](https://github.com/tavarestn/support-ops-control-tower) · [fincrime-kri-cockpit](https://github.com/tavarestn/fincrime-kri-cockpit) ([live](https://tavarestn.github.io/fincrime-kri-cockpit)) · [controls-testing-toolkit](https://github.com/tavarestn/controls-testing-toolkit) |
@@ -68,7 +68,7 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 
 | Project | What it shows |
 |---|---|
-| [**fincrime-data-platform**](https://github.com/tavarestn/fincrime-data-platform) | Daily batch pipeline for financial-crime data: Parquet lake (bronze), dbt silver and gold with SCD2 customer history and point-in-time joins, a quality gate that reconciles every day with the source, and an Airflow 3 DAG with ordered, idempotent backfills. **Runs every business day** on GitHub Actions with a public run history. Airflow · dbt · DuckDB |
+| [**fincrime-data-platform**](https://github.com/tavarestn/fincrime-data-platform) | Daily batch pipeline for financial-crime data: Parquet lake (bronze), dbt silver and gold with SCD2 customer history and point-in-time joins, a quality gate that reconciles every day with the source, an alert-case layer with analyst decisions, SLAs and SAR rate per rule, and an Airflow 3 DAG with ordered, idempotent backfills. **Runs every business day** on GitHub Actions with a public run history. Airflow · dbt · DuckDB |
 
 ### 🛠️ Operations & customer outcomes
 
