@@ -86,6 +86,7 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 |---|---|
 | [**braskem-maceio-analysis**](https://github.com/tavarestn/braskem-maceio-analysis) | *A conta de Maceió*: census 2010 vs 2022 shows the neighbourhoods hit by the salt-mining subsidence emptied out (Mutange: 2,632 → 0), set against R$40 thousand in federal fines and a R$40 billion police loss estimate. [Interactive page](https://tavarestn.github.io/braskem-maceio-analysis/) · DOI [10.5281/zenodo.25546990](https://doi.org/10.5281/zenodo.25546990). pandas · GeoPandas · IBGE |
 | [**elnino-sao-paulo**](https://github.com/tavarestn/elnino-sao-paulo) | The 2026 El Niño is the strongest since 1950. 76 years of NOAA and ERA5 data for six São Paulo cities separate El Niño from the warming trend, and ANEEL outage records show three storms cause about 40% of a year's hours without power in Enel SP's area. Updated weekly by GitHub Actions, open to new cities. pandas · DuckDB · SciPy |
+| [**mpox-brasil**](https://github.com/tavarestn/mpox-brasil) | Mpox in Brazil and São Paulo before Carnival 2027: WHO weekly series, 2026 official counts with a source for every number, a placebo test showing no consistent national post-Carnival jump (p = 0.88), interactive scenarios, vaccine doses per case (SP 3.3 vs RJ 11.7) and a data-based action plan. [Interactive page](https://tavarestn.github.io/mpox-brasil/). numpy · Plotly |
 
 Every project uses **synthetic or public data only**, runs its tests on every push, and states its
 results and limitations in the README.
