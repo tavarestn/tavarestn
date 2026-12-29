@@ -30,6 +30,7 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 | [**A conta de Maceió**](https://tavarestn.github.io/braskem-maceio-analysis/) | Interactive map of the 33 census tracts that emptied out |
 | [**El Niño ou aquecimento?**](https://tavarestn.github.io/elnino-sao-paulo/) | São Paulo climate and Enel power cuts, updated every week |
 | [**Fincrime KRI cockpit**](https://tavarestn.github.io/fincrime-kri-cockpit) | Risk indicators, thresholds and QA for a financial-crime operation |
+| [**Where Brazil's tech and finance talent studied**](https://tavarestn.github.io/universidades-tech/) | Explore 28 companies and 35 universities in English or Portuguese, take a quick quiz, and compare raw vs. size-adjusted rankings |
 
 ---
 
@@ -87,6 +88,7 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 | [**braskem-maceio-analysis**](https://github.com/tavarestn/braskem-maceio-analysis) | *A conta de Maceió*: census 2010 vs 2022 shows the neighbourhoods hit by the salt-mining subsidence emptied out (Mutange: 2,632 → 0), set against R$40 thousand in federal fines and a R$40 billion police loss estimate. [Interactive page](https://tavarestn.github.io/braskem-maceio-analysis/) · DOI [10.5281/zenodo.25546990](https://doi.org/10.5281/zenodo.25546990). pandas · GeoPandas · IBGE |
 | [**elnino-sao-paulo**](https://github.com/tavarestn/elnino-sao-paulo) | The 2026 El Niño is the strongest since 1950. 76 years of NOAA and ERA5 data for six São Paulo cities separate El Niño from the warming trend, and ANEEL outage records show three storms cause about 40% of a year's hours without power in Enel SP's area. Updated weekly by GitHub Actions, open to new cities. pandas · DuckDB · SciPy |
 | [**mpox-brasil**](https://github.com/tavarestn/mpox-brasil) | Mpox in Brazil and São Paulo before Carnival 2027: WHO weekly series, 2026 official counts with a source for every number, a placebo test showing no consistent national post-Carnival jump (p = 0.88), interactive scenarios, vaccine doses per case (SP 3.3 vs RJ 11.7) and a data-based action plan. [Interactive page](https://tavarestn.github.io/mpox-brasil/). numpy · Plotly |
+| [**universidades-tech**](https://github.com/tavarestn/universidades-tech) | *De onde vêm os profissionais das big techs, fintechs e bancos no Brasil*: which universities show up most at 28 big techs, fintechs and banks in Brazil, from aggregated public LinkedIn totals (no names). FGV is in the top 5 of 26 of the 28 companies, and adjusting for university size moves Mackenzie and FIAP up sharply. LinkedIn only shows each company's top 5, so absent means "no data", not zero. [Interactive page](https://tavarestn.github.io/universidades-tech/) (EN/PT). pandas · open data |
 
 Every project uses **synthetic or public data only**, runs its tests on every push, and states its
 results and limitations in the README.
