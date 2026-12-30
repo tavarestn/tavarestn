@@ -31,6 +31,9 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 | [**El Niño ou aquecimento?**](https://tavarestn.github.io/elnino-sao-paulo/) | São Paulo climate and Enel power cuts, updated every week |
 | [**Fincrime KRI cockpit**](https://tavarestn.github.io/fincrime-kri-cockpit) | Risk indicators, thresholds and QA for a financial-crime operation |
 | [**Where Brazil's tech and finance talent studied**](https://tavarestn.github.io/universidades-tech/) | Explore 28 companies and 35 universities in English or Portuguese, take a quick quiz, and compare raw vs. size-adjusted rankings |
+| [**Porta Aberta**](https://tavarestn.github.io/porta-aberta/en/) | Find grants, scholarships and paid internships worldwide, each confirmed on its official page every day. The [Portuguese site](https://tavarestn.github.io/porta-aberta/) adds free courses, bootcamps and internships by city |
+| [**Mpox in Brazil**](https://tavarestn.github.io/mpox-brasil/) | Move the scenario controls ahead of Carnival 2027 and check the source behind every number |
+| [**SQL and dbt quiz**](https://tavarestn.github.io/data-stack-trainer/) | Answer 55 questions on SQL, Snowflake, dbt, Superset and Lightdash |
 
 ---
 
@@ -57,6 +60,7 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 | [**pix-fraud-detection**](https://github.com/tavarestn/pix-fraud-detection) | Pix scam detection with point-in-time features, a cost-based threshold and reason codes for every alert. scikit-learn |
 | [**pix-fraud-recovery-monitor**](https://github.com/tavarestn/pix-fraud-recovery-monitor) | Self-updating monitor of Central Bank Pix fraud data: R$6.5 bn in accepted claims in Jan–Oct 2026, only 13.2% returned through the MED refund mechanism, and why the money is gone. Refreshes monthly with GitHub Actions |
 | [**company-risk-graph**](https://github.com/tavarestn/company-risk-graph) | Ownership graph of companies sanctioned in Brazil (CGU CEIS/CNEP/leniency + Central Bank penalties) crossed with the full Receita Federal partners file: 68.9k linked companies, people who are partners in 3+ sanctioned firms. Names and CPFs hashed. **Refreshes monthly** with GitHub Actions. DuckDB · NetworkX |
+| [**kyc-sql-cookbook**](https://github.com/tavarestn/kyc-sql-cookbook) | Nine AML and KYC detection patterns in plain, commented SQL, from structuring to overdue reviews. Each one is tested against synthetic bank data with planted cases, and every alert says why it fired. SQL · DuckDB |
 | [**crypto-travel-rule-kit**](https://github.com/tavarestn/crypto-travel-rule-kit) | Crypto compliance kit: Travel Rule payload checks (IVMS101-style), wallet risk by hops and exposure to illicit sources, and explained stablecoin typology alerts. Synthetic data |
 
 ### ⚖️ Regulation & compliance
@@ -66,6 +70,14 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 | [**regulatory-rag-assistant**](https://github.com/tavarestn/regulatory-rag-assistant) | Ask about Central Bank AML, Pix and cybersecurity rules and get answers that **cite the article**. BM25 · LLM with citation guard |
 | [**controls-testing-toolkit**](https://github.com/tavarestn/controls-testing-toolkit) | Statistical attribute sampling and reviewer-ready Excel workpapers for control testing. SciPy · openpyxl |
 | [**fincrime-kri-cockpit**](https://github.com/tavarestn/fincrime-kri-cockpit) | Key risk indicators and QA for a financial-crime operation: thresholds, escalation rules, QA sampling with critical criteria and reviewer agreement (kappa), published as a dashboard. [Live dashboard](https://tavarestn.github.io/fincrime-kri-cockpit) |
+
+### 🤖 AI agents
+
+| Project | What it shows |
+|---|---|
+| [**job-search-agents**](https://github.com/tavarestn/job-search-agents) | A job search split into eight agents with separate roles and four levels of autonomy. Every result line on a tailored resume must point to a fact on file, and a checker rejects any number that does not. In Portuguese. Python · agent skill |
+
+The sanctions agent and the regulatory assistant, listed above, are the other two AI projects.
 
 ### 🧱 Data engineering
 
@@ -88,8 +100,8 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 | [**braskem-maceio-analysis**](https://github.com/tavarestn/braskem-maceio-analysis) | *A conta de Maceió*: census 2010 vs 2022 shows the neighbourhoods hit by the salt-mining subsidence emptied out (Mutange: 2,632 → 0), set against R$40 thousand in federal fines and a R$40 billion police loss estimate. [Interactive page](https://tavarestn.github.io/braskem-maceio-analysis/) · DOI [10.5281/zenodo.25546990](https://doi.org/10.5281/zenodo.25546990). pandas · GeoPandas · IBGE |
 | [**elnino-sao-paulo**](https://github.com/tavarestn/elnino-sao-paulo) | The 2026 El Niño is the strongest since 1950. 76 years of NOAA and ERA5 data for six São Paulo cities separate El Niño from the warming trend, and ANEEL outage records show three storms cause about 40% of a year's hours without power in Enel SP's area. Updated weekly by GitHub Actions, open to new cities. pandas · DuckDB · SciPy |
 | [**mpox-brasil**](https://github.com/tavarestn/mpox-brasil) | Mpox in Brazil and São Paulo before Carnival 2027: WHO weekly series, 2026 official counts with a source for every number, a placebo test showing no consistent national post-Carnival jump (p = 0.88), interactive scenarios, vaccine doses per case (SP 3.3 vs RJ 11.7) and a data-based action plan. [Interactive page](https://tavarestn.github.io/mpox-brasil/). numpy · Plotly |
-| [**universidades-tech**](https://github.com/tavarestn/universidades-tech) | *De onde vêm os profissionais das big techs, fintechs e bancos no Brasil*: which universities show up most at 28 big techs, fintechs and banks in Brazil, from aggregated public LinkedIn totals (no names). FGV is in the top 5 of 26 of the 28 companies, and adjusting for university size moves Mackenzie and FIAP up sharply. LinkedIn only shows each company's top 5, so absent means "no data", not zero. [Interactive page](https://tavarestn.github.io/universidades-tech/) (EN/PT). pandas · open data |
-| [**porta-aberta**](https://github.com/tavarestn/porta-aberta) | *Porta Aberta*: free scholarships, courses, bootcamps, prizes and exchanges for students in Brazil, gathered from public sources and updated daily by GitHub Actions. [Interactive page](https://tavarestn.github.io/porta-aberta/). (PT). Python · open data |
+| [**universidades-tech**](https://github.com/tavarestn/universidades-tech) | Which universities show up most at 28 big techs, fintechs and banks in Brazil, from aggregated public LinkedIn totals with no names. FGV is in the top 5 of 26 of them, and adjusting for size moves Mackenzie and FIAP up sharply. [Interactive page](https://tavarestn.github.io/universidades-tech/) (EN/PT). pandas · open data |
+| [**porta-aberta**](https://github.com/tavarestn/porta-aberta) | *Porta Aberta* ("open door"): opportunities for any student, refreshed daily by GitHub Actions. The [Portuguese site](https://tavarestn.github.io/porta-aberta/) covers scholarships, free courses, bootcamps and internships by city. The [English site](https://tavarestn.github.io/porta-aberta/en/) lists programs worldwide that pay for projects or studies, and drops any listing whose official page no longer shows the deadline and the money. Python, no dependencies |
 
 Every project uses **synthetic or public data only**, runs its tests on every push, and states its
 results and limitations in the README.
@@ -124,5 +136,5 @@ pip install regulatory-rag-assistant
 
 ### 🎓 Learning
 
-Database & Data Engineering at Universidade Presbiteriana Mackenzie (2025–2027) · Google AI Student
+Database & Data Engineering at Universidade Presbiteriana Mackenzie (2025–2028) · Google AI Student
 Ambassador 2026 · FEBRABAN 200 · certifications from Anthropic, Databricks and the University of Maryland.
