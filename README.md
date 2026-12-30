@@ -33,6 +33,7 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 | [**Where Brazil's tech and finance talent studied**](https://tavarestn.github.io/universidades-tech/) | Explore 28 companies and 35 universities in English or Portuguese, take a quick quiz, and compare raw vs. size-adjusted rankings |
 | [**Porta Aberta**](https://tavarestn.github.io/porta-aberta/en/) | Find grants, scholarships and paid internships worldwide, each confirmed on its official page every day. The [Portuguese site](https://tavarestn.github.io/porta-aberta/) adds free courses, bootcamps and internships by city |
 | [**Mpox in Brazil**](https://tavarestn.github.io/mpox-brasil/) | Move the scenario controls ahead of Carnival 2027 and check the source behind every number |
+| [**Support ops control tower**](https://tavarestn.github.io/support-ops-control-tower/) | See which tickets are about to breach, which are in the wrong squad and who has capacity (synthetic data) |
 | [**SQL and dbt quiz**](https://tavarestn.github.io/data-stack-trainer/) | Answer 55 questions on SQL, Snowflake, dbt, Superset and Lightdash |
 
 ---
