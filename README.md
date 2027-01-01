@@ -139,3 +139,8 @@ pip install regulatory-rag-assistant
 
 Database & Data Engineering at Universidade Presbiteriana Mackenzie (2025–2028) · Google AI Student
 Ambassador 2026 · FEBRABAN 200 · certifications from Anthropic, Databricks and the University of Maryland.
+
+
+## Writing
+
+The Audit Trail, notes on FinCrime, payments, AI and auditability: https://www.linkedin.com/newsletters/dossi%C3%AA-fincrime-7540733359929573376/
