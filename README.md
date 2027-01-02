@@ -1,36 +1,34 @@
-<h1 align="left">Antonio Tavares</h1>
+## Antonio Tavares
 
-<p align="left">
-<b>Financial crime × data × AI automation</b><br/>
-KYC Senior Analyst at <b>Wise</b> · São Paulo, Brazil
-</p>
+**Financial crime, payments, data and AI**
 
-<p align="left">
-<a href="https://claude.ai/u/tavarestn"><img src="https://img.shields.io/badge/Claude-portfolio-D97757"/></a>
-<a href="https://www.linkedin.com/in/antonio-tavares-7951061b2"><img src="https://img.shields.io/badge/LinkedIn-Antonio%20Tavares-0A66C2?logo=linkedin&logoColor=white"/></a>
-<img src="https://img.shields.io/badge/languages-Portuguese%20·%20English-163300"/>
-<img src="https://img.shields.io/badge/focus-KYC%20·%20AML%20·%20Fraud%20·%20Compliance-9FE870"/>
-</p>
+KYC Senior Analyst at **Wise** · São Paulo, Brazil · Portuguese and English
 
-I review high-risk customers for a living (EDD/CDD across European and Asian jurisdictions) and I build
-the tools I wish compliance teams had: **explainable, tested and honest about their limits**.
+I review high-risk customers for a living (EDD and CDD across European and Asian jurisdictions) and I build the tools I wish compliance teams had: **explainable, tested and honest about their limits**.
 
-Before Wise, I spent years on the operational side of Brazilian fintech, in customer support, fraud
-support and an ombudsman team answering Central Bank complaints, where I led an automation front
-that shipped 30+ internal tools, including a response-template engine used by 18 squads.
+Before Wise, I spent years on the operational side of Brazilian fintech, in customer support, fraud support and an ombudsman team answering Central Bank complaints, where I led an automation front that built internal tools for the operation.
 
 ---
 
-### ▶️ Try without installing
+### The Audit Trail
+
+I write **The Audit Trail**, a publication on FinCrime, payments, AI and the evidence behind the decision. Every claim is traced to a source the reader can check.
+
+- Blog: [theaudittrail.blog](https://theaudittrail.blog)
+- Newsletter on LinkedIn: [The Audit Trail](https://www.linkedin.com/newsletters/dossi%C3%AA-fincrime-7540733359929573376/)
+
+---
+
+### Try without installing
 
 | Demo | What you can do |
 |---|---|
 | [**Sanctions screening**](https://tavarestn.github.io/sanctions-screening-agent/) | Screen a name in the browser and see why it matched. Benchmarked on the real OFAC SDN list: **98% precision, 90% recall** |
 | [**KYC case dossier**](https://tavarestn.github.io/kyc-case-dossier/) | Pick a company, read the one-page dossier and the SQL that built it |
-| [**A conta de Maceió**](https://tavarestn.github.io/braskem-maceio-analysis/) | Interactive map of the 33 census tracts that emptied out |
+| [**A conta de Maceió**](https://tavarestn.github.io/braskem-maceio-analysis/) | Interactive map of the census tracts that emptied out in Maceió |
 | [**El Niño ou aquecimento?**](https://tavarestn.github.io/elnino-sao-paulo/) | São Paulo climate and Enel power cuts, updated every week |
 | [**Fincrime KRI cockpit**](https://tavarestn.github.io/fincrime-kri-cockpit) | Risk indicators, thresholds and QA for a financial-crime operation |
-| [**Where Brazil's tech and finance talent studied**](https://tavarestn.github.io/universidades-tech/) | Explore 28 companies and 35 universities in English or Portuguese, take a quick quiz, and compare raw vs. size-adjusted rankings |
+| [**Where Brazil's tech and finance talent studied**](https://tavarestn.github.io/universidades-tech/) | Explore 28 companies and 35 universities in English or Portuguese, and compare raw vs. size-adjusted rankings |
 | [**Porta Aberta**](https://tavarestn.github.io/porta-aberta/en/) | Find grants, scholarships and paid internships worldwide, each confirmed on its official page every day. The [Portuguese site](https://tavarestn.github.io/porta-aberta/) adds free courses, bootcamps and internships by city |
 | [**Mpox in Brazil**](https://tavarestn.github.io/mpox-brasil/) | Move the scenario controls ahead of Carnival 2027 and check the source behind every number |
 | [**Support ops control tower**](https://tavarestn.github.io/support-ops-control-tower/) | See which tickets are about to breach, which are in the wrong squad and who has capacity (synthetic data) |
@@ -38,7 +36,7 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 
 ---
 
-### 👀 Start here
+### Start here
 
 | If you hire for | Look at these first |
 |---|---|
@@ -49,7 +47,7 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 
 ---
 
-### 🔎 Financial crime
+### Financial crime
 
 | Project | What it shows |
 |---|---|
@@ -59,12 +57,12 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 | [**fincrime-alerts**](https://github.com/tavarestn/fincrime-alerts) | Three explainable alert engines: counterparty mix (a counterparty at 20%+ of flow that does not fit the declared business), adverse media with a calibrated identity × adverse probability, and sanctions exposure from trade data (ports, IMO-listed vessels, evasion cues) that names the regime touched. Python, no dependencies |
 | [**sanctions-screening-agent**](https://github.com/tavarestn/sanctions-screening-agent) | Explainable sanctions screening with an **MCP server** so AI assistants can screen names. On the real OFAC SDN list (17,736 entities): 98% precision and 90% recall at threshold 85. [Live demo](https://tavarestn.github.io/sanctions-screening-agent/). RapidFuzz · MCP |
 | [**pix-fraud-detection**](https://github.com/tavarestn/pix-fraud-detection) | Pix scam detection with point-in-time features, a cost-based threshold and reason codes for every alert. scikit-learn |
-| [**pix-fraud-recovery-monitor**](https://github.com/tavarestn/pix-fraud-recovery-monitor) | Self-updating monitor of Central Bank Pix fraud data: R$6.5 bn in accepted claims in Jan–Oct 2026, only 13.2% returned through the MED refund mechanism, and why the money is gone. Refreshes monthly with GitHub Actions |
+| [**pix-fraud-recovery-monitor**](https://github.com/tavarestn/pix-fraud-recovery-monitor) | Self-updating monitor of Central Bank Pix fraud data: R$6.5 bn in accepted claims in Jan-Oct 2026, only 13.2% returned through the MED refund mechanism, and why the money is gone. Refreshes monthly with GitHub Actions |
 | [**company-risk-graph**](https://github.com/tavarestn/company-risk-graph) | Ownership graph of companies sanctioned in Brazil (CGU CEIS/CNEP/leniency + Central Bank penalties) crossed with the full Receita Federal partners file: 68.9k linked companies, people who are partners in 3+ sanctioned firms. Names and CPFs hashed. **Refreshes monthly** with GitHub Actions. DuckDB · NetworkX |
 | [**kyc-sql-cookbook**](https://github.com/tavarestn/kyc-sql-cookbook) | Nine AML and KYC detection patterns in plain, commented SQL, from structuring to overdue reviews. Each one is tested against synthetic bank data with planted cases, and every alert says why it fired. SQL · DuckDB |
 | [**crypto-travel-rule-kit**](https://github.com/tavarestn/crypto-travel-rule-kit) | Crypto compliance kit: Travel Rule payload checks (IVMS101-style), wallet risk by hops and exposure to illicit sources, and explained stablecoin typology alerts. Synthetic data |
 
-### ⚖️ Regulation & compliance
+### Regulation and compliance
 
 | Project | What it shows |
 |---|---|
@@ -72,7 +70,7 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 | [**controls-testing-toolkit**](https://github.com/tavarestn/controls-testing-toolkit) | Statistical attribute sampling and reviewer-ready Excel workpapers for control testing. SciPy · openpyxl |
 | [**fincrime-kri-cockpit**](https://github.com/tavarestn/fincrime-kri-cockpit) | Key risk indicators and QA for a financial-crime operation: thresholds, escalation rules, QA sampling with critical criteria and reviewer agreement (kappa), published as a dashboard. [Live dashboard](https://tavarestn.github.io/fincrime-kri-cockpit) |
 
-### 🤖 AI agents
+### AI agents
 
 | Project | What it shows |
 |---|---|
@@ -80,13 +78,13 @@ that shipped 30+ internal tools, including a response-template engine used by 18
 
 The sanctions agent and the regulatory assistant, listed above, are the other two AI projects.
 
-### 🧱 Data engineering
+### Data engineering
 
 | Project | What it shows |
 |---|---|
 | [**fincrime-data-platform**](https://github.com/tavarestn/fincrime-data-platform) | Daily batch pipeline for financial-crime data: Parquet lake (bronze), dbt silver and gold with SCD2 customer history and point-in-time joins, a quality gate that reconciles every day with the source, an alert-case layer with analyst decisions, SLAs and SAR rate per rule, and an Airflow 3 DAG with ordered, idempotent backfills. **Runs every business day** on GitHub Actions with a public run history. Airflow · dbt · DuckDB |
 
-### 🛠️ Operations & customer outcomes
+### Operations and customer outcomes
 
 | Project | What it shows |
 |---|---|
@@ -94,7 +92,7 @@ The sanctions agent and the regulatory assistant, listed above, are the other tw
 | [**bcb-complaints-analytics**](https://github.com/tavarestn/bcb-complaints-analytics) | 18 quarters of the Central Bank's complaint ranking: who gets the most upheld complaints per client, and the 2024 methodology break |
 | [**data-stack-trainer**](https://github.com/tavarestn/data-stack-trainer) | Learn SQL, Snowflake, dbt, Superset and Lightdash: a [55-question quiz](https://tavarestn.github.io/data-stack-trainer/), a synthetic KYC dataset, a dbt project with tests and Lightdash metrics, and SQL exercises with an auto-grader. dbt · DuckDB |
 
-### 🌎 Public-interest data
+### Public-interest data
 
 | Project | What it shows |
 |---|---|
@@ -104,12 +102,11 @@ The sanctions agent and the regulatory assistant, listed above, are the other tw
 | [**universidades-tech**](https://github.com/tavarestn/universidades-tech) | Which universities show up most at 28 big techs, fintechs and banks in Brazil, from aggregated public LinkedIn totals with no names. FGV is in the top 5 of 26 of them, and adjusting for size moves Mackenzie and FIAP up sharply. [Interactive page](https://tavarestn.github.io/universidades-tech/) (EN/PT). pandas · open data |
 | [**porta-aberta**](https://github.com/tavarestn/porta-aberta) | *Porta Aberta* ("open door"): opportunities for any student, refreshed daily by GitHub Actions. The [Portuguese site](https://tavarestn.github.io/porta-aberta/) covers scholarships, free courses, bootcamps and internships by city. The [English site](https://tavarestn.github.io/porta-aberta/en/) lists programs worldwide that pay for projects or studies, and drops any listing whose official page no longer shows the deadline and the money. Python, no dependencies |
 
-Every project uses **synthetic or public data only**, runs its tests on every push, and states its
-results and limitations in the README.
+Every project uses **synthetic or public data only**, runs its tests on every push, and states its results and limitations in the README.
 
 ---
 
-### 📦 Install and use
+### Install and use
 
 Two tools are published on PyPI and run on your machine:
 
@@ -120,7 +117,7 @@ pip install regulatory-rag-assistant
 
 `screening-mcp` plugs sanctions screening into any MCP client (Claude Desktop, Claude Code and others).
 
-### 🤝 Open source contributions
+### Open source contributions
 
 | Project | Contribution |
 |---|---|
@@ -129,18 +126,18 @@ pip install regulatory-rag-assistant
 
 ---
 
-### 🧰 Toolbox
+### Toolbox
 
 **Data** · SQL · Python · pandas · DuckDB · Snowflake · dbt · Databricks · PySpark
-**AI & automation** · LLMs · RAG · MCP · AI agents · Claude · Apps Script · APIs · Zapier
+
+**AI and automation** · LLMs · RAG · MCP · AI agents · Claude · Apps Script · APIs · Zapier
+
 **Domain** · KYC / CDD / EDD · AML monitoring · sanctions · fraud · complaints handling · control testing
 
-### 🎓 Learning
+### Learning
 
-Database & Data Engineering at Universidade Presbiteriana Mackenzie (2025–2028) · Google AI Student
-Ambassador 2026 · FEBRABAN 200 · certifications from Anthropic, Databricks and the University of Maryland.
+Database & Data Engineering at Universidade Presbiteriana Mackenzie (2025-2028) · Google AI Student Ambassador 2026 · FEBRABAN 200 · certifications from Anthropic, Databricks and the University of Maryland.
 
+### Writing
 
-## Writing
-
-The Audit Trail, notes on FinCrime, payments, AI and auditability: https://www.linkedin.com/newsletters/dossi%C3%AA-fincrime-7540733359929573376/
+I write **The Audit Trail** on FinCrime, payments and AI: the blog is at [theaudittrail.blog](https://theaudittrail.blog) and the newsletter runs on [LinkedIn](https://www.linkedin.com/newsletters/dossi%C3%AA-fincrime-7540733359929573376/).
